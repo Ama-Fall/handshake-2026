@@ -164,6 +164,19 @@
     box-shadow:0 10px 26px rgba(0,0,0,.35), 0 0 18px rgba(45,212,238,.08);
   }
   .moment figure.shot img{height:180px}
+  .p-builder figure.shot{
+    border-color:rgba(177,140,255,.45);
+    box-shadow:0 12px 32px rgba(0,0,0,.35), 0 0 22px rgba(177,140,255,.10);
+  }
+
+  /* ---------- brand work (Builder panel) ---------- */
+  .brandwork{margin-top:26px; border-top:1px solid var(--line); padding-top:22px}
+  .brandwork h4{margin:0 0 6px; font-size:1.08rem}
+  .brandwork .bw-lead{margin:0 0 16px; color:var(--muted); font-size:.95rem; line-height:1.55}
+  .bw-grid{display:grid; grid-template-columns:300px 1fr; gap:14px; align-items:start}
+  figure.shot video{display:block; width:100%; max-height:480px; background:#05070f; object-fit:cover}
+  .dmoose{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+  .dmoose figure.shot img{aspect-ratio:3/4}
 
   /* ---------- moments ---------- */
   .moments{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
@@ -241,6 +254,9 @@
     .moments{grid-template-columns:1fr}
     .guides{grid-template-columns:1fr}
     .photos{grid-template-columns:1fr}
+    .bw-grid{grid-template-columns:1fr}
+    .dmoose{grid-template-columns:1fr}
+    figure.shot video{max-height:440px}
     header{padding-top:46px}
     .panel{padding:24px 20px}
   }
@@ -410,6 +426,27 @@
         <li>11 study guide websites built in 2026</li>
         <li>UGC creator across brand platforms</li>
       </ul>
+      <div class="brandwork">
+        <h4>Real brand work — the Builder, on camera</h4>
+        <p class="bw-lead">The study guides are only half of the building. The other half is me on camera, making the short videos brands run.</p>
+        <div class="bw-grid">
+          <figure class="shot">
+            <video controls preload="none" poster="ugc-pitch-poster.jpg" playsinline width="720" height="1280" aria-label="Amadou's 28-second UGC creator pitch video">
+              <source src="ugc-pitch.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>My 28-second creator pitch — the video brands see first.</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="dmoose">
+              <img src="dmoose-bar.jpg" alt="Amadou smiling while holding the assembled DMoose doorway pull-up bar upright" width="1320" height="1760" loading="lazy" decoding="async">
+              <img src="dmoose-dip.jpg" alt="Amadou doing a dip on the DMoose pull-up bar, side profile" width="1320" height="1760" loading="lazy" decoding="async">
+              <img src="dmoose-pushup.jpg" alt="Amadou in a push-up position gripping the handles of the DMoose pull-up bar" width="1320" height="1760" loading="lazy" decoding="async">
+            </div>
+            <figcaption>UGC brand work for DMoose Fitness: their doorway pull-up bar, assembled and put to work.</figcaption>
+          </figure>
+        </div>
+      </div>
     </article>
   </section>
 
