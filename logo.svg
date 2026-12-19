@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="t d">
+  <title id="t">Four Roads, One Year logo</title>
+  <desc id="d">Four curved roads in cyan, gold, orange, and violet converging into one bright gold star on a dark navy badge.</desc>
+
+  <!-- badge -->
+  <rect x="4" y="4" width="92" height="92" rx="24" fill="#0c1226" stroke="#8ca0ff" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- soft halo behind the convergence star -->
+  <circle cx="70" cy="50" r="13" fill="#ffd873" opacity="0.22"/>
+
+  <!-- four roads, converging -->
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M15,25 C36,25 50,41 65,47" stroke="#2dd4ee"/>
+    <path d="M15,42 C38,42 52,47 65,49" stroke="#ffc94d"/>
+    <path d="M15,58 C38,58 52,53 65,51" stroke="#ff8a5c"/>
+    <path d="M15,75 C36,75 50,59 65,53" stroke="#b18cff"/>
+  </g>
+
+  <!-- road origins -->
+  <g>
+    <circle cx="15" cy="25" r="4.5" fill="#2dd4ee"/>
+    <circle cx="15" cy="42" r="4.5" fill="#ffc94d"/>
+    <circle cx="15" cy="58" r="4.5" fill="#ff8a5c"/>
+    <circle cx="15" cy="75" r="4.5" fill="#b18cff"/>
+  </g>
+
+  <!-- convergence star -->
+  <path d="M70,33 C72.6,43.4 76.6,47.4 87,50 C76.6,52.6 72.6,56.6 70,67 C67.4,56.6 63.4,52.6 53,50 C63.4,47.4 67.4,43.4 70,33 Z" fill="#ffd873"/>
+  <circle cx="70" cy="50" r="3" fill="#fff7dd"/>
+</svg>

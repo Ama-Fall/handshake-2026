@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Four Roads, One Year — Amadou Fall · 2026 Year in Review</title>
 <meta name="description" content="Amadou Fall's 2026 year in review: nursing prerequisites, Air Force ROTC, healthcare work, and building study guide websites — four roads becoming one.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <style>
   :root{
     --bg:#070b18; --bg2:#0c1226; --panel:#101830; --panel2:#0d1430;
@@ -47,6 +48,10 @@
   /* ---------- hero ---------- */
   header{padding:64px 0 8px; text-align:center}
   .kicker{letter-spacing:.34em; text-transform:uppercase; font-size:.72rem; color:var(--gold); font-weight:700}
+  .brand{display:flex; align-items:center; justify-content:center; gap:16px; margin:16px 0 6px}
+  .brand h1{margin:0}
+  .logo{width:52px; height:52px; flex:0 0 auto; filter:drop-shadow(0 0 14px rgba(255,216,115,.35))}
+  @media (max-width:520px){.brand{gap:12px} .logo{width:44px; height:44px}}
   h1{
     font-size:clamp(2.6rem, 8.5vw, 4.6rem); line-height:1.04; font-weight:800; margin:16px 0 6px;
     background:linear-gradient(92deg,#7ee7fc 0%, #b18cff 38%, #ffc94d 72%, #ff8a5c 100%);
@@ -216,7 +221,10 @@
 
   <header>
     <div class="kicker">2026 Year in Review</div>
-    <h1>Four Roads, One Year</h1>
+    <div class="brand">
+      <img class="logo" src="logo.svg" alt="Four Roads, One Year logo" width="52" height="52">
+      <h1>Four Roads, One Year</h1>
+    </div>
     <div class="hero-sub">Amadou Fall · San Antonio, Texas</div>
     <p class="hero-meta">A nursing prerequisites student, an Air Force <button class="def" data-term="AFROTC">ROTC</button> cadet, a healthcare worker, and a builder — all at the same time, at two colleges, on one calendar. Tap any dotted term for a quick definition.</p>
     <div class="hero-roads">
@@ -316,8 +324,9 @@
     <article class="panel p-worker" data-panel="worker">
       <div class="tag">Road three · On the floor</div>
       <h3>The Worker — healthcare, hands on</h3>
-      <p>Part-time work as a <button class="def" data-term="RBT">Registered Behavior Technician (RBT)</button>, plus two national certifications earned on the way to nursing: Certified <button class="def" data-term="EKG">EKG</button> Technician and Certified <button class="def" data-term="Phlebotomy">Phlebotomy</button> Technician. In June I started at Behavior Frontiers and worked two jobs through the summer, then left McDonald's on August 28 after more than two years there.</p>
+      <p>Part-time work as a <button class="def" data-term="RBT">Registered Behavior Technician (RBT)</button> — a national certification through the Behavior Analyst Certification Board — plus two national healthcare certifications earned on the way to nursing: Certified <button class="def" data-term="EKG">EKG</button> Technician and Certified <button class="def" data-term="Phlebotomy">Phlebotomy</button> Technician. In June I started at Behavior Frontiers and worked two jobs through the summer, then left McDonald's on August 28 after more than two years there.</p>
       <ul>
+        <li>Registered Behavior Technician (RBT) certification</li>
         <li>Part-time RBT at Behavior Frontiers since June 1, 2026</li>
         <li>Certified EKG Technician + Certified Phlebotomy Technician</li>
         <li>20 healthcare applications submitted across San Antonio</li>
