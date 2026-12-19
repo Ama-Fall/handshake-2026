@@ -126,6 +126,32 @@
   .guide b{display:block; font-size:1.02rem}
   .guide span{color:var(--muted); font-size:.86rem}
 
+  /* ---------- photos ---------- */
+  figure.shot{
+    margin:0; border-radius:18px; overflow:hidden;
+    background:rgba(10,15,34,.65); border:1px solid var(--line);
+  }
+  figure.shot img{display:block; width:100%; object-fit:cover}
+  figure.shot figcaption{padding:11px 14px; font-size:.86rem; color:var(--muted); line-height:1.45}
+  .photos{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:20px}
+  .photos figure.shot img{aspect-ratio:4/3}
+  .p-cadet figure.shot{
+    border-color:rgba(255,201,77,.45);
+    box-shadow:0 12px 32px rgba(0,0,0,.35), 0 0 22px rgba(255,201,77,.10);
+  }
+  .shot-single{max-width:380px; margin:22px auto 0}
+  .shot-single img{aspect-ratio:3/4}
+  .p-nurse figure.shot{
+    border-color:rgba(45,212,238,.45);
+    box-shadow:0 12px 32px rgba(0,0,0,.35), 0 0 22px rgba(45,212,238,.10);
+  }
+  .moment figure.shot{
+    margin-bottom:15px;
+    border-color:rgba(45,212,238,.40);
+    box-shadow:0 10px 26px rgba(0,0,0,.35), 0 0 18px rgba(45,212,238,.08);
+  }
+  .moment figure.shot img{height:180px}
+
   /* ---------- moments ---------- */
   .moments{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
   .moment{
@@ -178,6 +204,7 @@
     .stats{grid-template-columns:repeat(2,1fr)}
     .moments{grid-template-columns:1fr}
     .guides{grid-template-columns:1fr}
+    .photos{grid-template-columns:1fr}
     header{padding-top:46px}
     .panel{padding:24px 20px}
   }
@@ -259,6 +286,10 @@
         <li>Official immunization record picked up and secured</li>
         <li>Eyes on intensive care and pediatrics once the nursing years arrive</li>
       </ul>
+      <figure class="shot shot-single">
+        <img src="nurse-study.jpg" alt="Laptop by a campus window showing a parasitology presentation script" width="1320" height="1760" loading="lazy" decoding="async">
+        <figcaption>My study setup. Parasitology presentation script open, campus right outside the window.</figcaption>
+      </figure>
     </article>
 
     <article class="panel p-cadet" data-panel="cadet">
@@ -270,6 +301,16 @@
         <li>Nursing-first degree plan backed by the cadre</li>
         <li>Target: Air Force clinical nursing, specialty <button class="def" data-term="46N">46N</button></li>
       </ul>
+      <div class="photos">
+        <figure class="shot">
+          <img src="cadet-pyramid.jpg" alt="Detachment 842 cadets in matching black shirts stacked in a human pyramid on the grass" width="1320" height="990" loading="lazy" decoding="async">
+          <figcaption>Detachment 842 cadets, stacked up for the group photo. Yes, the pyramid held.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="cadet-picnic.jpg" alt="Detachment 842 cadets sharing pizza at a picnic, with cadre in uniform kneeling in front" width="1320" height="990" loading="lazy" decoding="async">
+          <figcaption>Detachment picnic. Pizza boxes stacked, cadre up front with us.</figcaption>
+        </figure>
+      </div>
     </article>
 
     <article class="panel p-worker" data-panel="worker">
@@ -318,6 +359,10 @@
         <p><button class="def" data-term="EKG">EKG</button> and <button class="def" data-term="Phlebotomy">phlebotomy</button> certifications earned while building study guide websites like the <button class="def" data-term="NASM">NASM</button>, <button class="def" data-term="NHA">NHA</button>, <button class="def" data-term="TEAS">TEAS</button> and <button class="def" data-term="HESI">HESI</button>, and Healthcare Core Facts guides — and serving as a Detachment 842 crosstown cadet. Proof, not just a plan, before nursing school even starts.</p>
       </article>
       <article class="moment m-fun">
+        <figure class="shot">
+          <img src="road-sunset.jpg" alt="Highway at sunset seen from a car, traffic lights streaming under a dramatic sky" width="1320" height="1760" loading="lazy" decoding="async">
+          <figcaption>The road between campuses at sunset. Half my year happened on roads like this one.</figcaption>
+        </figure>
         <div class="m-tag">Funny / Unexpected</div>
         <h3>My car lasted 40 miles</h3>
         <p>I bought my 2015 Subaru Legacy on December 17. About 40 miles in, the low oil warning lit up. I reached the family friend mechanic 10 minutes before closing, and the car spent its first night at the shop.</p>
