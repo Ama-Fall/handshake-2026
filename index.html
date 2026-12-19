@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Four Roads, One Year — Amadou Fall · 2026 Year in Review</title>
 <meta name="description" content="Amadou Fall's 2026 year in review: nursing prerequisites, Air Force ROTC, healthcare work, and building study guide websites — four roads becoming one.">
+<meta property="og:title" content="Four Roads, One Year — Amadou Fall · 2026 Year in Review">
+<meta property="og:description" content="Amadou Fall's 2026 year in review: nursing prerequisites, Air Force ROTC, healthcare work, and building study guide websites — four roads becoming one.">
+<meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <style>
   :root{
@@ -58,6 +61,11 @@
     -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
   }
   .hero-sub{font-size:clamp(1.15rem,3.6vw,1.6rem); font-weight:600; color:var(--ink)}
+  .hero-hook{
+    font-size:clamp(1.3rem,4.4vw,2rem); font-weight:800; line-height:1.32;
+    max-width:820px; margin:20px auto 0; color:var(--ink);
+  }
+  .hero-hook em{font-style:normal; color:var(--gold)}
   .hero-meta{color:var(--muted); margin-top:10px; font-size:1rem}
   .hero-roads{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:22px}
   .hero-roads span{
@@ -204,6 +212,29 @@
   }
   footer{margin-top:54px; text-align:center; color:var(--muted); font-size:.88rem}
   footer .fine{margin-top:6px; font-size:.8rem; opacity:.8}
+  footer .built{margin-top:14px; color:var(--ink); font-weight:600}
+  .foot-links{display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center; margin-top:10px}
+  .foot-links a{color:var(--gold); text-decoration:none; font-weight:600; font-size:.86rem}
+  .foot-links a:hover{text-decoration:underline}
+
+  /* ---------- motion & polish ---------- */
+  .reveal{opacity:0; transform:translateY(20px); transition:opacity .65s ease, transform .65s ease}
+  .reveal.in{opacity:1; transform:none}
+  .moment{transition:transform .25s ease, box-shadow .25s ease; transform-style:preserve-3d; will-change:transform}
+  .moment:hover{box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .moment figure.shot img{animation:kenburns 16s ease-in-out infinite alternate}
+  @keyframes kenburns{from{transform:scale(1)} to{transform:scale(1.09)}}
+  .pulse{fill:none; stroke:var(--gold); stroke-width:2; opacity:.7; transform-box:fill-box; transform-origin:center; animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1); opacity:.7} 70%{transform:scale(2.6); opacity:0} 100%{transform:scale(2.6); opacity:0}}
+  .panel.on{animation:rise .45s ease}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none}
+    .dashmove{animation:none}
+    .moment figure.shot img{animation:none}
+    .pulse{animation:none; opacity:0}
+    .panel.on{animation:none}
+    html{scroll-behavior:auto}
+  }
 
   @media (max-width:760px){
     .stats{grid-template-columns:repeat(2,1fr)}
@@ -226,6 +257,7 @@
       <h1>Four Roads, One Year</h1>
     </div>
     <div class="hero-sub">Amadou Fall · San Antonio, Texas</div>
+    <p class="hero-hook">Two colleges. Two jobs. One summer I outgrew McDonald's. <em>Four roads, all running at once — and every one of them moved.</em></p>
     <p class="hero-meta">A nursing prerequisites student, an Air Force <button class="def" data-term="AFROTC">ROTC</button> cadet, a healthcare worker, and a builder — all at the same time, at two colleges, on one calendar. Tap any dotted term for a quick definition.</p>
     <div class="hero-roads">
       <span class="hr-nurse">The Nurse</span>
@@ -249,6 +281,7 @@
         <circle class="node" cx="30" cy="122" r="8" fill="#ffc94d"/>
         <circle class="node" cx="30" cy="192" r="8" fill="#ff8a5c"/>
         <circle class="node" cx="30" cy="262" r="8" fill="#b18cff"/>
+        <circle class="pulse" cx="622" cy="150" r="11"/>
         <circle class="node" cx="622" cy="150" r="11" fill="#ffd873"/>
         <circle class="node" cx="838" cy="150" r="8" fill="#ffffff"/>
         <text class="maplabel" x="52" y="48">The Nurse</text>
@@ -266,14 +299,42 @@
   </header>
 
   <div class="stats">
-    <div class="stat s1"><b>2</b><small>colleges at once — St. Philip's College + <button class="def" data-term="UTSA">UTSA</button> crosstown</small></div>
-    <div class="stat s2"><b>2</b><small>national healthcare certifications — <button class="def" data-term="EKG">EKG</button> + <button class="def" data-term="Phlebotomy">phlebotomy</button></small></div>
-    <div class="stat s3"><b>136</b><small>scholarship applications submitted in 2026</small></div>
-    <div class="stat s4"><b>11</b><small>study guide websites built in 2026</small></div>
+    <div class="stat s1 reveal"><b data-count="2">2</b><small>colleges at once — St. Philip's College + <button class="def" data-term="UTSA">UTSA</button> crosstown</small></div>
+    <div class="stat s2 reveal"><b data-count="2">2</b><small>national healthcare certifications — <button class="def" data-term="EKG">EKG</button> + <button class="def" data-term="Phlebotomy">phlebotomy</button></small></div>
+    <div class="stat s3 reveal"><b data-count="136">136</b><small>scholarship applications submitted in 2026 — and still applying</small></div>
+    <div class="stat s4 reveal"><b data-count="11">11</b><small>study guide websites built in 2026</small></div>
   </div>
 
+  <section id="moments">
+    <div class="sec-head reveal">
+      <div class="kicker">Moments</div>
+      <h2>The three that tell the year</h2>
+    </div>
+    <div class="moments">
+      <article class="moment m-hard reveal">
+        <div class="m-tag">Hardest</div>
+        <h3>The calendar with no white space</h3>
+        <p>St. Philip's classes, UTSA crosstown <button class="def" data-term="AFROTC">AFROTC</button> Detachment 842, and part-time <button class="def" data-term="RBT">RBT</button> work — all at once, plus two jobs through the summer while finishing nursing prerequisites and applying for entry-level healthcare roles. Nothing got dropped.</p>
+      </article>
+      <article class="moment m-proud reveal">
+        <div class="m-tag">Proudest</div>
+        <h3>Certified, twice over</h3>
+        <p><button class="def" data-term="EKG">EKG</button> and <button class="def" data-term="Phlebotomy">phlebotomy</button> certifications earned while building study guide websites like the <button class="def" data-term="NASM">NASM</button>, <button class="def" data-term="NHA">NHA</button>, <button class="def" data-term="TEAS">TEAS</button> and <button class="def" data-term="HESI">HESI</button>, and Healthcare Core Facts guides — and serving as a Detachment 842 crosstown cadet. Proof, not just a plan, before nursing school even starts.</p>
+      </article>
+      <article class="moment m-fun reveal">
+        <figure class="shot">
+          <img src="road-sunset.jpg" alt="Highway at sunset seen from a car, traffic lights streaming under a dramatic sky" width="1320" height="1760" loading="lazy" decoding="async">
+          <figcaption>The road between campuses at sunset. Half my year happened on roads like this one.</figcaption>
+        </figure>
+        <div class="m-tag">Funny / Unexpected</div>
+        <h3>My car lasted 40 miles</h3>
+        <p>I bought my 2015 Subaru Legacy on December 17. About 40 miles in, the low oil warning lit up. I reached the family friend mechanic 10 minutes before closing, and the car spent its first night at the shop.</p>
+      </article>
+    </div>
+  </section>
+
   <section id="roads">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div class="kicker">The Four Roads</div>
       <h2>One year, four directions</h2>
       <p>Every road ran at the same time. Pick a road to see what 2026 looked like from inside it.</p>
@@ -329,7 +390,8 @@
         <li>Registered Behavior Technician (RBT) certification</li>
         <li>Part-time RBT at Behavior Frontiers since June 1, 2026</li>
         <li>Certified EKG Technician + Certified Phlebotomy Technician</li>
-        <li>20 healthcare applications submitted across San Antonio</li>
+        <li>20 healthcare applications and interviews across San Antonio</li>
+        <li>December 2026: earned my first entry-level healthcare job offer</li>
         <li>Left McDonald's August 28, 2026, after starting there April 21, 2024</li>
       </ul>
     </article>
@@ -351,70 +413,43 @@
     </article>
   </section>
 
-  <section id="moments">
-    <div class="sec-head">
-      <div class="kicker">Moments</div>
-      <h2>The three that tell the year</h2>
-    </div>
-    <div class="moments">
-      <article class="moment m-hard">
-        <div class="m-tag">Hardest</div>
-        <h3>The calendar with no white space</h3>
-        <p>St. Philip's classes, UTSA crosstown <button class="def" data-term="AFROTC">AFROTC</button> Detachment 842, and part-time <button class="def" data-term="RBT">RBT</button> work — all at once, plus two jobs through the summer while finishing nursing prerequisites and applying for entry-level healthcare roles. Nothing got dropped.</p>
-      </article>
-      <article class="moment m-proud">
-        <div class="m-tag">Proudest</div>
-        <h3>Certified, twice over</h3>
-        <p><button class="def" data-term="EKG">EKG</button> and <button class="def" data-term="Phlebotomy">phlebotomy</button> certifications earned while building study guide websites like the <button class="def" data-term="NASM">NASM</button>, <button class="def" data-term="NHA">NHA</button>, <button class="def" data-term="TEAS">TEAS</button> and <button class="def" data-term="HESI">HESI</button>, and Healthcare Core Facts guides — and serving as a Detachment 842 crosstown cadet. Proof, not just a plan, before nursing school even starts.</p>
-      </article>
-      <article class="moment m-fun">
-        <figure class="shot">
-          <img src="road-sunset.jpg" alt="Highway at sunset seen from a car, traffic lights streaming under a dramatic sky" width="1320" height="1760" loading="lazy" decoding="async">
-          <figcaption>The road between campuses at sunset. Half my year happened on roads like this one.</figcaption>
-        </figure>
-        <div class="m-tag">Funny / Unexpected</div>
-        <h3>My car lasted 40 miles</h3>
-        <p>I bought my 2015 Subaru Legacy on December 17. About 40 miles in, the low oil warning lit up. I reached the family friend mechanic 10 minutes before closing, and the car spent its first night at the shop.</p>
-      </article>
-    </div>
-  </section>
 
   <section id="timeline">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div class="kicker">Timeline</div>
       <h2>How 2026 actually went</h2>
     </div>
     <div class="timeline">
-      <div class="tl">
+      <div class="tl reveal">
         <div class="when">Fall 2025</div>
         <h3>Two colleges, one plan</h3>
         <p>Started as a crosstown cadet with <button class="def" data-term="AFROTC">AFROTC</button> Detachment 842 at <button class="def" data-term="UTSA">UTSA</button> while studying at St. Philip's College, with the cadre backing the nursing-first route: associate degree, then <button class="def" data-term="RN">RN</button>, then the <button class="def" data-term="BSN">RN-to-BSN</button> bridge.</p>
       </div>
-      <div class="tl">
+      <div class="tl reveal">
         <div class="when">2026 · Prerequisites</div>
         <h3>Earning the right to apply</h3>
         <p>Nursing prerequisites at St. Philip's — microbiology, nutrition, and the rest — plus entrance-exam prep, the official immunization record, and applications going out in spring 2027.</p>
       </div>
-      <div class="tl">
+      <div class="tl reveal">
         <div class="when">June – August 2026</div>
         <h3>Two jobs, one summer</h3>
         <p>Started at Behavior Frontiers on June 1 as a part-time <button class="def" data-term="RBT">RBT</button>, worked two jobs through the summer, and finally left McDonald's on August 28 after more than two years there. Along the way: <button class="def" data-term="EKG">EKG</button> and <button class="def" data-term="Phlebotomy">phlebotomy</button> certifications and 20 healthcare applications.</p>
       </div>
-      <div class="tl">
+      <div class="tl reveal">
         <div class="when">2026 · After hours</div>
         <h3>The build</h3>
         <p>Eleven study guide websites built, including the <button class="def" data-term="NASM">NASM</button> Study Guide, <button class="def" data-term="NHA">NHA</button> Study Guide, <button class="def" data-term="TEAS">TEAS</button> and <button class="def" data-term="HESI">HESI</button> Study Guide, and Healthcare Core Facts Study Guide — plus UGC work for brands.</p>
       </div>
-      <div class="tl">
+      <div class="tl reveal">
         <div class="when">December 2026</div>
         <h3>The finale</h3>
-        <p>136 scholarship applications submitted, the official immunization record in hand, and a first car that spent night one at the mechanic. Four roads, still moving.</p>
+        <p>136 scholarship applications submitted, a first entry-level healthcare job offer earned after 20 applications and interviews, the official immunization record in hand, and a first car that spent night one at the mechanic. Four roads, still moving.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="finale">
+    <div class="finale reveal">
       <div class="kicker">2027</div>
       <h2>Four roads become one</h2>
       <p>In 2027 the roads converge: nursing applications go out in spring, the associate degree leads to <button class="def" data-term="RN">RN</button> and then the <button class="def" data-term="BSN">RN-to-BSN</button> bridge, and the cadet road points at Air Force nursing — specialty <button class="def" data-term="46N">46N</button>. Same builder energy, one direction.</p>
@@ -430,6 +465,13 @@
   <footer>
     <p>Four Roads, One Year — Amadou Fall's 2026 Year in Review, built for the Handshake “Create Your 2026 Year in Review” challenge.</p>
     <p class="fine">St. Philip's College · UTSA · AFROTC Detachment 842 · San Antonio, Texas</p>
+    <div class="foot-links">
+      <a href="https://nasm.amadoufall.me" target="_blank" rel="noopener">NASM Study Guide</a>
+      <a href="https://nha.amadoufall.me" target="_blank" rel="noopener">NHA Study Guide</a>
+      <a href="https://teas.amadoufall.me" target="_blank" rel="noopener">TEAS and HESI Study Guide</a>
+      <a href="https://health.amadoufall.me" target="_blank" rel="noopener">Healthcare Core Facts Study Guide</a>
+    </div>
+    <p class="built">Built with Muse · Amadou Fall · San Antonio, Texas</p>
   </footer>
 </div>
 
@@ -504,6 +546,85 @@
   });
   document.addEventListener('click', function(e){ if (!pop.contains(e.target)) closePop(); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closePop(); });
+
+  var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* scroll reveal */
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if (REDUCED || !('IntersectionObserver' in window)) {
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          var sibs = Array.prototype.filter.call(en.target.parentNode.children, function(c){ return c.classList && c.classList.contains('reveal'); });
+          var idx = sibs.indexOf(en.target);
+          en.target.style.transitionDelay = Math.min(idx, 4) * 80 + 'ms';
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold: .12});
+    els.forEach(function(el){ io.observe(el); });
+  })();
+
+  /* animated stat counters */
+  (function(){
+    var nums = document.querySelectorAll('.stat b[data-count]');
+    function run(b){
+      var target = parseInt(b.dataset.count, 10);
+      if (REDUCED) { b.textContent = target; return; }
+      var t0 = null, dur = 1300;
+      function step(ts){
+        if (!t0) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        b.textContent = Math.round(target * eased);
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    if (!('IntersectionObserver' in window)) { nums.forEach(run); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { run(en.target); io.unobserve(en.target); } });
+    }, {threshold: .4});
+    nums.forEach(function(b){ io.observe(b); });
+  })();
+
+  /* star map roads draw in */
+  (function(){
+    var paths = document.querySelectorAll('.mapbox .roadpath:not(.dashmove)');
+    if (REDUCED) return;
+    paths.forEach(function(pth, i){
+      var len = pth.getTotalLength();
+      pth.style.strokeDasharray = len;
+      pth.style.strokeDashoffset = len;
+      pth.style.transition = 'stroke-dashoffset 1.5s ease ' + (i * 0.18) + 's';
+    });
+    var box = document.querySelector('.mapbox');
+    function draw(){ paths.forEach(function(pth){ pth.style.strokeDashoffset = '0'; }); }
+    if (!('IntersectionObserver' in window)) { draw(); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { draw(); io.disconnect(); } });
+    }, {threshold: .3});
+    io.observe(box);
+  })();
+
+  /* moment card tilt */
+  (function(){
+    if (REDUCED || !window.matchMedia('(pointer: fine)').matches) return;
+    document.querySelectorAll('.moment').forEach(function(card){
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var rx = ((e.clientY - r.top) / r.height - .5) * -5;
+        var ry = ((e.clientX - r.left) / r.width - .5) * 5;
+        card.style.transform = 'perspective(700px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-4px)';
+      });
+      card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+    });
+  })();
 </script>
 </body>
 </html>
